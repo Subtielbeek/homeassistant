@@ -1,5 +1,5 @@
 blueprint:
-  name: Variable Lighting
+  name: Variable Lightings
   description: Set brightness based on light intensity
   domain: automation
   source_url: https://github.com/Subtielbeek/homeassistant/blob/master/blueprints/variable_lighting.yaml
